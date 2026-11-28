@@ -8,7 +8,7 @@ UrbanGrid is a MERN-based, multi-tenant platform foundation for managing public 
 
 ## Project status
 
-<badge>Milestones 1–6 merged into `main`</badge>
+**Current status: milestones 1–6 are merged into `main`.**
 
 The first six milestones are implemented on the default branch. The repository's PR history records PRs #1–#5 as merged; milestone 1 is the initial foundation.
 
